@@ -1,0 +1,1323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lucient Studio - Precision. Execution. Legacy.</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Premium Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://api.fontshare.com/v2/css?f[]=satoshi@500,600,700&display=swap" rel="stylesheet">
+    
+    <!-- New Fonts -->
+    <link href="https://fonts.cdnfonts.com/css/monument-extended" rel="stylesheet">
+    <link href="https://fonts.cdnfonts.com/css/sohne" rel="stylesheet">
+    <link href="https://fonts.cdnfonts.com/css/space-grotesk" rel="stylesheet">
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.min.js"></script>
+</head>
+<body>
+    <svg id="svg"></svg>
+    
+    <!-- HUD Overlay Elements -->
+    <div class="hud-overlay">
+        <div class="grid-overlay"></div>
+    </div>
+    
+    <!-- Premium Grid Background -->
+    <canvas id="grid-canvas"></canvas>
+    
+    <!-- Enhanced 3D Holographic Elements -->
+    <div id="hologram-container" class="hologram-sharp"></div>
+    
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content-wrapper">
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    <span class="badge-text">Available for Select Projects</span>
+                </div>
+                
+                <h1 class="hero-title">
+                    <span class="title-line">PRECISION.</span>
+                    <span class="title-line">EXECUTION.</span>
+                    <span class="title-line">LEGACY.</span>
+                </h1>
+                
+                <p class="hero-description">
+                    Crafting elite digital experiences with strategic precision.<br/>
+                    Where visionary design meets measurable business impact.
+                </p>
+                
+                <div class="hero-metrics">
+                    <div class="metric-item">
+                        <span class="metric-value">47+</span>
+                        <span class="metric-label">Projects Delivered</span>
+                    </div>
+                    <div class="metric-divider"></div>
+                    <div class="metric-item">
+                        <span class="metric-value">89%</span>
+                        <span class="metric-label">Success Rate</span>
+                    </div>
+                    <div class="metric-divider"></div>
+                    <div class="metric-item">
+                        <span class="metric-value">3.2x</span>
+                        <span class="metric-label">Average ROI</span>
+                    </div>
+                </div>
+                
+                <div class="hero-cta-group">
+                    <button class="btn-primary">
+                        <span>Begin Consultation</span>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                    <button class="btn-secondary">
+                        <span>View Portfolio</span>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Floating Info Cards -->
+            <div class="floating-card card-1">
+                <div class="card-icon">🎯</div>
+                <div class="card-content">
+                    <div class="card-label">Current Focus</div>
+                    <div class="card-value">Enterprise Solutions</div>
+                </div>
+            </div>
+            
+            <div class="floating-card card-2">
+                <div class="card-icon">⚡</div>
+                <div class="card-content">
+                    <div class="card-label">Avg. Timeline</div>
+                    <div class="card-value">4-6 Weeks</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="work-section-new">
+            <div class="section-header-new">
+                <h2 class="section-title-new">Selected Work</h2>
+                <p class="section-subtitle-new">Interactive showcase of transformative digital experiences</p>
+            </div>
+            
+            <div class="projects-container">
+                <!-- Project Capsule 1 -->
+                <div class="project-capsule" data-project="1">
+                    <div class="capsule-header">
+                        <div class="capsule-badge">E-Commerce</div>
+                        <div class="capsule-title">Premium Retail Platform</div>
+                        <div class="capsule-expand-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M19 9L12 16L5 9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                    </div>
+                    
+                    <div class="capsule-content">
+                        <div class="capsule-image-wrapper">
+                            <div class="capsule-main-image" style="background-image: url('https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800')">
+                                <div class="image-overlay"></div>
+                            </div>
+                            <div class="capsule-detail-images">
+                                <div class="detail-img" style="background-image: url('https://images.unsplash.com/photo-1551650975-87deedd944c3?w=400')"></div>
+                                <div class="detail-img" style="background-image: url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400')"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="capsule-info">
+                            <p class="capsule-description">Transforming digital retail with conversion-optimized design that elevates brand perception while driving unprecedented revenue growth through strategic UX and data-driven optimization.</p>
+                            
+                            <div class="capsule-tags">
+                                <span class="tag">React</span>
+                                <span class="tag">Next.js</span>
+                                <span class="tag">Stripe</span>
+                                <span class="tag">Analytics</span>
+                            </div>
+                            
+                            <div class="capsule-metrics">
+                                <div class="metric-pill">
+                                    <span class="metric-icon">📈</span>
+                                    <span class="metric-text">+214% Revenue</span>
+                                </div>
+                                <div class="metric-pill">
+                                    <span class="metric-icon">⚡</span>
+                                    <span class="metric-text">0.8s Load Time</span>
+                                </div>
+                                <div class="metric-pill">
+                                    <span class="metric-icon">🎯</span>
+                                    <span class="metric-text">47% Conversion</span>
+                                </div>
+                            </div>
+                            
+                            <button class="capsule-cta">
+                                View Case Study
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                    <path d="M6 12L10 8L6 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project Capsule 2 -->
+                <div class="project-capsule" data-project="2">
+                    <div class="capsule-header">
+                        <div class="capsule-badge">FinTech</div>
+                        <div class="capsule-title">Intelligence Dashboard</div>
+                        <div class="capsule-expand-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M19 9L12 16L5 9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                    </div>
+                    
+                    <div class="capsule-content">
+                        <div class="capsule-image-wrapper">
+                            <div class="capsule-main-image" style="background-image: url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800')">
+                                <div class="image-overlay"></div>
+                            </div>
+                            <div class="capsule-detail-images">
+                                <div class="detail-img" style="background-image: url('https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400')"></div>
+                                <div class="detail-img" style="background-image: url('https://images.unsplash.com/photo-1551650975-87deedd944c3?w=400')"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="capsule-info">
+                            <p class="capsule-description">Democratizing complex financial data through intuitive interfaces that empower strategic decision-making at every organizational level with real-time insights and predictive analytics.</p>
+                            
+                            <div class="capsule-tags">
+                                <span class="tag">Vue.js</span>
+                                <span class="tag">D3.js</span>
+                                <span class="tag">WebSockets</span>
+                                <span class="tag">AI/ML</span>
+                            </div>
+                            
+                            <div class="capsule-metrics">
+                                <div class="metric-pill">
+                                    <span class="metric-icon">⏱️</span>
+                                    <span class="metric-text">-68% Decision Time</span>
+                                </div>
+                                <div class="metric-pill">
+                                    <span class="metric-icon">📊</span>
+                                    <span class="metric-text">Real-time Data</span>
+                                </div>
+                                <div class="metric-pill">
+                                    <span class="metric-icon">🔐</span>
+                                    <span class="metric-text">Bank-grade Security</span>
+                                </div>
+                            </div>
+                            
+                            <button class="capsule-cta">
+                                View Case Study
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                    <path d="M6 12L10 8L6 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project Capsule 3 -->
+                <div class="project-capsule" data-project="3">
+                    <div class="capsule-header">
+                        <div class="capsule-badge">Health Tech</div>
+                        <div class="capsule-title">Wellness Ecosystem</div>
+                        <div class="capsule-expand-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M19 9L12 16L5 9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                    </div>
+                    
+                    <div class="capsule-content">
+                        <div class="capsule-image-wrapper">
+                            <div class="capsule-main-image" style="background-image: url('https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800')">
+                                <div class="image-overlay"></div>
+                            </div>
+                            <div class="capsule-detail-images">
+                                <div class="detail-img" style="background-image: url('https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400')"></div>
+                                <div class="detail-img" style="background-image: url('https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=400')"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="capsule-info">
+                            <p class="capsule-description">Creating holistic digital experiences that seamlessly integrate into users' wellness journeys, driving engagement and positive health outcomes through personalized, data-driven insights.</p>
+                            
+                            <div class="capsule-tags">
+                                <span class="tag">React Native</span>
+                                <span class="tag">HealthKit</span>
+                                <span class="tag">Firebase</span>
+                                <span class="tag">ML Models</span>
+                            </div>
+                            
+                            <div class="capsule-metrics">
+                                <div class="metric-pill">
+                                    <span class="metric-icon">⭐</span>
+                                    <span class="metric-text">4.9★ Rating</span>
+                                </div>
+                                <div class="metric-pill">
+                                    <span class="metric-icon">👥</span>
+                                    <span class="metric-text">500K+ Users</span>
+                                </div>
+                                <div class="metric-pill">
+                                    <span class="metric-icon">📱</span>
+                                    <span class="metric-text">85% Daily Active</span>
+                                </div>
+                            </div>
+                            
+                            <button class="capsule-cta">
+                                View Case Study
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                    <path d="M6 12L10 8L6 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Process Section - Exact from B file -->
+        <section id="process" class="enhanced-work">
+            <div class="section-header-enhanced">
+                <div class="floating-badge scroll-element">
+                    <span class="badge-icon">✦</span>
+                    <span class="badge-text">Featured Work</span>
+                </div>
+                <h2 class="section-title-enhanced scroll-element">Crafting Digital Excellence</h2>
+                <p class="section-subtitle-enhanced scroll-element stagger-delay-1">Where visionary design meets technical precision to create experiences that drive measurable business outcomes</p>
+            </div>
+            
+            <div class="work-capsules-container">
+                <div class="work-capsule scroll-element" data-capsule="1">
+                    <div class="capsule-inner">
+                        <div class="capsule-front">
+                            <div class="capsule-glow"></div>
+                            <div class="capsule-badge">E-commerce</div>
+                            <h3 class="capsule-title">Premium Retail Experience</h3>
+                            <div class="capsule-tags">
+                                <span class="tag">UI/UX</span>
+                                <span class="tag">Conversion</span>
+                                <span class="tag">Strategy</span>
+                            </div>
+                            <div class="capsule-metric">
+                                <span class="metric-value">+214%</span>
+                                <span class="metric-label">Revenue Growth</span>
+                            </div>
+                        </div>
+                        <div class="capsule-back">
+                            <p class="capsule-description">Transforming digital retail with conversion-optimized design that elevates brand perception while driving unprecedented revenue growth through strategic UX improvements and data-driven optimization.</p>
+                            <div class="capsule-stats">
+                                <div class="stat-item">
+                                    <span class="stat-num">89%</span>
+                                    <span class="stat-lbl">Cart Recovery</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-num">3.2x</span>
+                                    <span class="stat-lbl">ROI</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="work-capsule scroll-element stagger-delay-1" data-capsule="2">
+                    <div class="capsule-inner">
+                        <div class="capsule-front">
+                            <div class="capsule-glow"></div>
+                            <div class="capsule-badge">FinTech</div>
+                            <h3 class="capsule-title">Intelligence Platform</h3>
+                            <div class="capsule-tags">
+                                <span class="tag">Dashboard</span>
+                                <span class="tag">Analytics</span>
+                                <span class="tag">Real-time</span>
+                            </div>
+                            <div class="capsule-metric">
+                                <span class="metric-value">-68%</span>
+                                <span class="metric-label">Decision Time</span>
+                            </div>
+                        </div>
+                        <div class="capsule-back">
+                            <p class="capsule-description">Democratizing complex financial data through intuitive interfaces that empower strategic decision-making at every level with real-time insights and predictive analytics.</p>
+                            <div class="capsule-stats">
+                                <div class="stat-item">
+                                    <span class="stat-num">2.4M</span>
+                                    <span class="stat-lbl">Data Points</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-num">99.9%</span>
+                                    <span class="stat-lbl">Uptime</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="work-capsule scroll-element stagger-delay-2" data-capsule="3">
+                    <div class="capsule-inner">
+                        <div class="capsule-front">
+                            <div class="capsule-glow"></div>
+                            <div class="capsule-badge">Health Tech</div>
+                            <h3 class="capsule-title">Wellness Ecosystem</h3>
+                            <div class="capsule-tags">
+                                <span class="tag">Mobile</span>
+                                <span class="tag">IoT</span>
+                                <span class="tag">AI</span>
+                            </div>
+                            <div class="capsule-metric">
+                                <span class="metric-value">4.9★</span>
+                                <span class="metric-label">User Rating</span>
+                            </div>
+                        </div>
+                        <div class="capsule-back">
+                            <p class="capsule-description">Creating holistic digital experiences that seamlessly integrate into users' wellness journeys, driving engagement and positive outcomes through personalized AI-driven recommendations.</p>
+                            <div class="capsule-stats">
+                                <div class="stat-item">
+                                    <span class="stat-num">500K+</span>
+                                    <span class="stat-lbl">Active Users</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-num">92%</span>
+                                    <span class="stat-lbl">Retention</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Capabilities Section -->
+        <section id="work-1" class="work-section-1">
+        <div class="section-header-capsule-1 scroll-element-1">
+            <div class="capsule-badge-1">PORTFOLIO</div>
+            <h2 class="section-title-1">Crafting Digital Excellence</h2>
+            <p class="section-subtitle-1">Where visionary design meets technical precision</p>
+        </div>
+        
+        <div class="floating-capsules-container-1">
+            <div class="capsule-item-1 scroll-element-1" data-capsule-1="1">
+                <div class="capsule-header-1">
+                    <div class="capsule-icon-1">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                            <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <div class="capsule-meta-1">
+                        <span class="capsule-category-1">E-COMMERCE</span>
+                        <h3 class="capsule-title-1">Premium Retail Experience</h3>
+                    </div>
+                    <div class="capsule-expand-icon-1">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                </div>
+                
+                <div class="capsule-content-1">
+                    <div class="capsule-description-1">
+                        <p>Transforming digital retail through conversion-optimized design that elevates brand perception while driving unprecedented revenue growth.</p>
+                    </div>
+                    <div class="capsule-tags-1">
+                        <span class="tag-1">UI/UX Design</span>
+                        <span class="tag-1">React</span>
+                        <span class="tag-1">Shopify</span>
+                        <span class="tag-1">Analytics</span>
+                    </div>
+                    <div class="capsule-metrics-1">
+                        <div class="metric-bubble-1">
+                            <div class="metric-value-1">+214%</div>
+                            <div class="metric-label-1">Revenue Growth</div>
+                        </div>
+                        <div class="metric-bubble-1">
+                            <div class="metric-value-1">3.2s</div>
+                            <div class="metric-label-1">Load Time</div>
+                        </div>
+                        <div class="metric-bubble-1">
+                            <div class="metric-value-1">89%</div>
+                            <div class="metric-label-1">Conversion Rate</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="capsule-item-1 scroll-element-1" data-capsule-1="2">
+                <div class="capsule-header-1">
+                    <div class="capsule-icon-1">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <rect x="3" y="3" width="18" height="18" rx="2" stroke="currentColor" stroke-width="2"/>
+                            <path d="M3 9H21" stroke="currentColor" stroke-width="2"/>
+                            <path d="M9 21V9" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <div class="capsule-meta-1">
+                        <span class="capsule-category-1">FINTECH</span>
+                        <h3 class="capsule-title-1">Financial Intelligence Platform</h3>
+                    </div>
+                    <div class="capsule-expand-icon-1">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                </div>
+                
+                <div class="capsule-content-1">
+                    <div class="capsule-description-1">
+                        <p>Democratizing complex financial data through intuitive interfaces that empower strategic decision-making at every organizational level.</p>
+                    </div>
+                    <div class="capsule-tags-1">
+                        <span class="tag-1">Data Visualization</span>
+                        <span class="tag-1">Next.js</span>
+                        <span class="tag-1">TypeScript</span>
+                        <span class="tag-1">API Integration</span>
+                    </div>
+                    <div class="capsule-metrics-1">
+                        <div class="metric-bubble-1">
+                            <div class="metric-value-1">-68%</div>
+                            <div class="metric-label-1">Decision Time</div>
+                        </div>
+                        <div class="metric-bubble-1">
+                            <div class="metric-value-1">12K+</div>
+                            <div class="metric-label-1">Active Users</div>
+                        </div>
+                        <div class="metric-bubble-1">
+                            <div class="metric-value-1">99.9%</div>
+                            <div class="metric-label-1">Uptime</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="capsule-item-1 scroll-element-1" data-capsule-1="3">
+                <div class="capsule-header-1">
+                    <div class="capsule-icon-1">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2Z" stroke="currentColor" stroke-width="2"/>
+                            <path d="M12 6V12L16 14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <div class="capsule-meta-1">
+                        <span class="capsule-category-1">HEALTH TECH</span>
+                        <h3 class="capsule-title-1">Patient Care System</h3>
+                    </div>
+                    <div class="capsule-expand-icon-1">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                </div>
+                
+                <div class="capsule-content-1">
+                    <div class="capsule-description-1">
+                        <p>Revolutionizing healthcare delivery through secure, accessible digital platforms that enhance patient-provider communication and treatment outcomes.</p>
+                    </div>
+                    <div class="capsule-tags-1">
+                        <span class="tag-1">HIPAA Compliant</span>
+                        <span class="tag-1">React Native</span>
+                        <span class="tag-1">Node.js</span>
+                        <span class="tag-1">Security</span>
+                    </div>
+                    <div class="capsule-metrics-1">
+                        <div class="metric-bubble-1">
+                            <div class="metric-value-1">45%</div>
+                            <div class="metric-label-1">Efficiency Gain</div>
+                        </div>
+                        <div class="metric-bubble-1">
+                            <div class="metric-value-1">24/7</div>
+                            <div class="metric-label-1">Accessibility</div>
+                        </div>
+                        <div class="metric-bubble-1">
+                            <div class="metric-value-1">98%</div>
+                            <div class="metric-label-1">Patient Satisfaction</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section id="process-1" class="work-process-1">
+        <div class="section-header-capsule-1 scroll-element-1">
+            <div class="capsule-badge-1">PROCESS</div>
+            <h2 class="section-title-1">Strategic Development Framework</h2>
+            <p class="framework-subtitle-1">A meticulous approach to digital craftsmanship</p>
+        </div>
+        
+        <div class="process-timeline-1">
+            <div class="timeline-track-1"></div>
+            
+            <div class="process-chip-1 scroll-element-1">
+                <div class="chip-number-1">01</div>
+                <div class="chip-content-1">
+                    <div class="chip-header-1">
+                        <h4>Discovery & Strategy</h4>
+                        <div class="chip-icon-1">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" stroke="currentColor" stroke-width="2"/>
+                                <path d="M12 16V12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                <path d="M12 8H12.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="chip-description-1">
+                        <p>Deep dive into business objectives, user needs, and technical requirements to establish a comprehensive project foundation.</p>
+                    </div>
+                    <div class="chip-tags-1">
+                        <span class="mini-tag-1">Research</span>
+                        <span class="mini-tag-1">Analysis</span>
+                        <span class="mini-tag-1">Strategy</span>
+                        <span class="mini-tag-1">Planning</span>
+                    </div>
+                    <div class="chip-arrow-1">Define → Design → Develop</div>
+                </div>
+            </div>
+            
+            <div class="process-chip-1 scroll-element-1">
+                <div class="chip-number-1">02</div>
+                <div class="chip-content-1">
+                    <div class="chip-header-1">
+                        <h4>Architecture & Design</h4>
+                        <div class="chip-icon-1">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M21 16V8.00002C20.9996 7.6493 20.9071 7.30483 20.7315 7.00119C20.556 6.69754 20.3037 6.44539 20 6.27002L13 2.27002C12.696 2.09449 12.3511 2.00208 12 2.00208C11.6489 2.00208 11.304 2.09449 11 2.27002L4 6.27002C3.69626 6.44539 3.44398 6.69754 3.26846 7.00119C3.09294 7.30483 3.00036 7.6493 3 8.00002V16C3.00036 16.3508 3.09294 16.6952 3.26846 16.9989C3.44398 17.3025 3.69626 17.5547 4 17.73L11 21.73C11.304 21.9056 11.6489 21.998 12 21.998C12.3511 21.998 12.696 21.9056 13 21.73L20 17.73C20.3037 17.5547 20.556 17.3025 20.7315 16.9989C20.9071 16.6952 20.9996 16.3508 21 16Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="chip-description-1">
+                        <p>Crafting scalable technical architectures and intuitive user interfaces that balance aesthetic excellence with functional precision.</p>
+                    </div>
+                    <div class="chip-tags-1">
+                        <span class="mini-tag-1">Wireframing</span>
+                        <span class="mini-tag-1">Prototyping</span>
+                        <span class="mini-tag-1">System Design</span>
+                        <span class="mini-tag-1">UX Research</span>
+                    </div>
+                    <div class="chip-arrow-1">Blueprint → Prototype → Validate</div>
+                </div>
+            </div>
+            
+            <div class="process-chip-1 scroll-element-1">
+                <div class="chip-number-1">03</div>
+                <div class="chip-content-1">
+                    <div class="chip-header-1">
+                        <h4>Development & Testing</h4>
+                        <div class="chip-icon-1">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M14.5 2.5L21 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M20 13.5V19C20 19.5304 19.7893 20.0391 19.4142 20.4142C19.0391 20.7893 18.5304 21 18 21H6C5.46957 21 4.96086 20.7893 4.58579 20.4142C4.21071 20.0391 4 19.5304 4 19V5C4 4.46957 4.21071 3.96086 4.58579 3.58579C4.96086 3.21071 5.46957 3 6 3H11.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M7 15L9 17L13 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="chip-description-1">
+                        <p>Agile development cycles with continuous integration, rigorous testing, and quality assurance to deliver robust, production-ready solutions.</p>
+                    </div>
+                    <div class="chip-tags-1">
+                        <span class="mini-tag-1">Agile</span>
+                        <span class="mini-tag-1">Testing</span>
+                        <span class="mini-tag-1">CI/CD</span>
+                        <span class="mini-tag-1">Optimization</span>
+                    </div>
+                    <div class="chip-arrow-1">Build → Test → Iterate</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section id="services-1" class="services-section-1">
+        <div class="section-header-capsule-1 scroll-element-1">
+            <div class="capsule-badge-1">SERVICES</div>
+            <h2 class="section-title-1">Comprehensive Digital Solutions</h2>
+            <p class="section-subtitle-1">End-to-end services tailored to your unique requirements</p>
+        </div>
+        
+        <div class="services-orbit-container-1">
+            <div class="orbit-center-1">
+                <div class="center-pulse-1"></div>
+                <div class="center-content-1">
+                    <span>360°</span>
+                    <div class="center-tagline-1">DIGITAL SERVICES</div>
+                </div>
+            </div>
+            
+            <div class="service-bubble-1" style="--angle-1: 0deg; --distance-1: 280px;">
+                <div class="bubble-inner-1">
+                    <div class="bubble-icon-1">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+                            <path d="M12 15C13.6569 15 15 13.6569 15 12C15 10.3431 13.6569 9 12 9C10.3431 9 9 10.3431 9 12C9 13.6569 10.3431 15 12 15Z" stroke="currentColor" stroke-width="2"/>
+                            <path d="M19.4 15C19.2669 15.3044 19.1307 15.6057 18.9917 15.9039C18.624 16.6973 18.2199 17.4721 17.781 18.225C17.1246 19.3242 16.3764 20.3644 15.5448 21.3333C14.7826 22.2222 13.9195 23.0152 12.975 23.6944C12.6924 23.9004 12.3495 24.0074 12 24.0074C11.6505 24.0074 11.3076 23.9004 11.025 23.6944C10.0805 23.0152 9.21741 22.2222 8.45522 21.3333C7.62358 20.3644 6.87543 19.3242 6.21896 18.225C5.78014 17.4721 5.37596 16.6973 5.00833 15.9039C4.86934 15.6057 4.73306 15.3044 4.59998 15" stroke="currentColor" stroke-width="2"/>
+                            <path d="M19.4 9C19.2669 8.69558 19.1307 8.39434 18.9917 8.09612C18.624 7.30274 18.2199 6.52789 17.781 5.77502C17.1246 4.67579 16.3764 3.6356 15.5448 2.66667C14.7826 1.77778 13.9195 0.984848 12.975 0.305556C12.6924 0.0995935 12.3495 -0.00744629 12 -0.00744629C11.6505 -0.00744629 11.3076 0.0995935 11.025 0.305556C10.0805 0.984848 9.21741 1.77778 8.45522 2.66667C7.62358 3.6356 6.87543 4.67579 6.21896 5.77502C5.78014 6.52789 5.37596 7.30274 5.00833 8.09612C4.86934 8.39434 4.73306 8.69558 4.59998 9" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>UI/UX Design</h3>
+                    <div class="bubble-content-1">
+                        <p>Creating intuitive, engaging user experiences that drive conversion and user satisfaction through meticulous research and design thinking.</p>
+                        <ul class="bubble-features-1">
+                            <li>User Research & Personas</li>
+                            <li>Wireframing & Prototyping</li>
+                            <li>Interaction Design</li>
+                            <li>Usability Testing</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="service-bubble-1" style="--angle-1: 72deg; --distance-1: 280px;">
+                <div class="bubble-inner-1">
+                    <div class="bubble-icon-1">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+                            <path d="M14 2C14 2 16.2 2.2 19 5C21.8 7.8 22 10 22 10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M14 2V8H20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M2 12C2 12 2.2 9.8 5 7C7.8 4.2 10 4 10 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M2 12H8V18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M22 12C22 12 21.8 14.2 19 17C16.2 19.8 14 20 14 20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M22 12H16V6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M10 20C10 20 7.8 19.8 5 17C2.2 14.2 2 12 2 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M10 20V14H4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3>Web Development</h3>
+                    <div class="bubble-content-1">
+                        <p>Building performant, scalable web applications using modern frameworks and best practices for optimal user experience and maintainability.</p>
+                        <ul class="bubble-features-1">
+                            <li>React & Next.js</li>
+                            <li>TypeScript</li>
+                            <li>Performance Optimization</li>
+                            <li>Progressive Web Apps</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="service-bubble-1" style="--angle-1: 144deg; --distance-1: 280px;">
+                <div class="bubble-inner-1">
+                    <div class="bubble-icon-1">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+                            <rect x="2" y="3" width="20" height="14" rx="2" stroke="currentColor" stroke-width="2"/>
+                            <path d="M8 21H16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M12 17V21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3>Mobile Development</h3>
+                    <div class="bubble-content-1">
+                        <p>Developing cross-platform mobile applications that deliver native-like performance while maximizing code reuse and development efficiency.</p>
+                        <ul class="bubble-features-1">
+                            <li>React Native</li>
+                            <li>iOS & Android</li>
+                            <li>Offline Capabilities</li>
+                            <li>App Store Deployment</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="service-bubble-1" style="--angle-1: 216deg; --distance-1: 280px;">
+                <div class="bubble-inner-1">
+                    <div class="bubble-icon-1">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+                            <path d="M12 15C13.6569 15 15 13.6569 15 12C15 10.3431 13.6569 9 12 9C10.3431 9 9 10.3431 9 12C9 13.6569 10.3431 15 12 15Z" stroke="currentColor" stroke-width="2"/>
+                            <path d="M2 12C2 12 5 6 12 6C19 6 22 12 22 12C22 12 19 18 12 18C5 18 2 12 2 12Z" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>Brand Strategy</h3>
+                    <div class="bubble-content-1">
+                        <p>Crafting compelling brand narratives and visual identities that resonate with target audiences and differentiate in competitive markets.</p>
+                        <ul class="bubble-features-1">
+                            <li>Brand Positioning</li>
+                            <li>Visual Identity</li>
+                            <li>Content Strategy</li>
+                            <li>Market Research</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="service-bubble-1" style="--angle-1: 288deg; --distance-1: 280px;">
+                <div class="bubble-inner-1">
+                    <div class="bubble-icon-1">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+                            <path d="M21 16V8.00002C20.9996 7.6493 20.9071 7.30483 20.7315 7.00119C20.556 6.69754 20.3037 6.44539 20 6.27002L13 2.27002C12.696 2.09449 12.3511 2.00208 12 2.00208C11.6489 2.00208 11.304 2.09449 11 2.27002L4 6.27002C3.69626 6.44539 3.44398 6.69754 3.26846 7.00119C3.09294 7.30483 3.00036 7.6493 3 8.00002V16C3.00036 16.3508 3.09294 16.6952 3.26846 16.9989C3.44398 17.3025 3.69626 17.5547 4 17.73L11 21.73C11.304 21.9056 11.6489 21.998 12 21.998C12.3511 21.998 12.696 21.9056 13 21.73L20 17.73C20.3037 17.5547 20.556 17.3025 20.7315 16.9989C20.9071 16.6952 20.9996 16.3508 21 16Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M3.27002 6.96002L12 12L20.73 6.96002" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M12 22.08V12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3>Technical Consulting</h3>
+                    <div class="bubble-content-1">
+                        <p>Providing expert guidance on technology stack selection, architecture decisions, and digital transformation strategies.</p>
+                        <ul class="bubble-features-1">
+                            <li>Architecture Review</li>
+                            <li>Technology Audits</li>
+                            <li>Team Mentoring</li>
+                            <li>Digital Roadmaps</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section id="principles-1" class="principles-section-1">
+        <div class="section-header-capsule-1 scroll-element-1">
+            <div class="capsule-badge-1">PRINCIPLES</div>
+            <h2 class="section-title-1">Our Design Philosophy</h2>
+            <p class="section-subtitle-1">The core values that guide every project we undertake</p>
+        </div>
+        
+        <div class="principles-wave-1">
+            <div class="principle-pill-1 scroll-element-1">
+                <div class="pill-number-1">01</div>
+                <div class="pill-content-1">
+                    <div class="pill-icon-wrapper-1">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" stroke="currentColor" stroke-width="2"/>
+                            <path d="M12 6V12L16 14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h4>User-Centered Design</h4>
+                    <p>Every decision is rooted in user research and validated through testing. We prioritize accessibility, inclusivity, and creating experiences that feel intuitive and empowering.</p>
+                    <div class="pill-expand-1">
+                        Learn more
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M6 12L10 8L6 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="principle-pill-1 scroll-element-1">
+                <div class="pill-number-1">02</div>
+                <div class="pill-content-1">
+                    <div class="pill-icon-wrapper-1">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M14.5 2.5L21 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M20 13.5V19C20 19.5304 19.7893 20.0391 19.4142 20.4142C19.0391 20.7893 18.5304 21 18 21H6C5.46957 21 4.96086 20.7893 4.58579 20.4142C4.21071 20.0391 4 19.5304 4 19V5C4 4.46957 4.21071 3.96086 4.58579 3.58579C4.96086 3.21071 5.46957 3 6 3H11.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M7 15L9 17L13 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h4>Technical Excellence</h4>
+                    <p>We embrace modern development practices, write clean, maintainable code, and implement robust testing strategies to ensure long-term project success and scalability.</p>
+                    <div class="pill-expand-1">
+                        Learn more
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M6 12L10 8L6 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="principle-pill-1 scroll-element-1">
+                <div class="pill-number-1">03</div>
+                <div class="pill-content-1">
+                    <div class="pill-icon-wrapper-1">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M2 3H8C9.06087 3 10.0783 3.42143 10.8284 4.17157C11.5786 4.92172 12 5.93913 12 7V21C12 20.2044 11.6839 19.4413 11.1213 18.8787C10.5587 18.3161 9.79565 18 9 18H2V3Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M22 3H16C14.9391 3 13.9217 3.42143 13.1716 4.17157C12.4214 4.92172 12 5.93913 12 7V21C12 20.2044 12.3161 19.4413 12.8787 18.8787C13.4413 18.3161 14.2044 18 15 18H22V3Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h4>Collaborative Partnership</h4>
+                    <p>We work as an extension of your team, maintaining transparent communication and involving stakeholders throughout the design and development process.</p>
+                    <div class="pill-expand-1">
+                        Learn more
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M6 12L10 8L6 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <!-- CTA / Contact Section -->
+        <section id="contact" class="portfolio-cta scroll-element stagger-delay-3">
+            <div class="cta-content glass-container">
+                <h3 class="cta-title">Ready to Begin Your Mission?</h3>
+                <p class="cta-subtitle">Let's discuss how our strategic approach can transform your digital presence with precision and measurable results.</p>
+                <button class="cta-button tactical">
+                    <span class="button-text">INITIATE CONSULTATION</span>
+                    <span class="button-glow"></span>
+                </button>
+            </div>
+        </section>
+        
+        <!-- Footer -->
+       <!-- Updated Footer Section -->
+<footer class="footer">
+    <div class="footer-content">
+        <div class="footer-brand">
+            <div class="footer-logo">Lucient Studio</div>
+            <p class="footer-tagline">Crafting elite digital experiences with strategic precision. Where visionary design meets measurable business impact.</p>
+            <div class="easter-egg">
+                <span class="easter-egg-trigger">Crafted with precision and purpose</span>
+                <div class="easter-egg-message">
+                    🚀 Discovered our secret message! You're among the curious few.
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-contact">
+            <h4 class="footer-heading">Contact</h4>
+            <div class="contact-info">
+                <a href="mailto:hello@lucient.studio" class="contact-item">
+                    <svg class="contact-icon" viewBox="0 0 24 24" fill="none">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke="currentColor" stroke-width="2"/>
+                        <polyline points="22,6 12,13 2,6" stroke="currentColor" stroke-width="2"/>
+                    </svg>
+                    hello@lucient.studio
+                </a>
+                <div class="contact-item">
+                    <svg class="contact-icon" viewBox="0 0 24 24" fill="none">
+                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" stroke="currentColor" stroke-width="2"/>
+                        <circle cx="12" cy="10" r="3" stroke="currentColor" stroke-width="2"/>
+                    </svg>
+                    San Francisco, CA
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-social">
+            <h4 class="footer-heading">Connect</h4>
+            <div class="social-links">
+                <a href="#" class="social-link" aria-label="Twitter">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                        <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </a>
+                <a href="#" class="social-link" aria-label="LinkedIn">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" stroke="currentColor" stroke-width="2"/>
+                        <rect x="2" y="9" width="4" height="12" stroke="currentColor" stroke-width="2"/>
+                        <circle cx="4" cy="4" r="2" stroke="currentColor" stroke-width="2"/>
+                    </svg>
+                </a>
+                <a href="#" class="social-link" aria-label="Instagram">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5" stroke="currentColor" stroke-width="2"/>
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" stroke="currentColor" stroke-width="2"/>
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" stroke="currentColor" stroke-width="2"/>
+                    </svg>
+                </a>
+                <a href="#" class="social-link" aria-label="Dribbble">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                        <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+                        <path d="M8.56 2.75c4.37 6.03 6.02 9.42 8.03 17.72m-1.35-7.65c-5.25-1.5-9.05-2.75-12.3-2.75" stroke="currentColor" stroke-width="2"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="footer-copyright">
+                &copy; 2024 Lucient Studio. All rights reserved.
+            </div>
+            <div class="footer-links">
+                <a href="#">Privacy</a>
+                <a href="#">Terms</a>
+                <a href="#">Contact</a>
+            </div>
+        </div>
+    </div>
+</footer>
+    </main>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/chroma-js/2.1.0/chroma.min.js"></script>
+    <script src="main.js"></script>
+    <script src="image-loader.js"></script>
+    <script src="premium-grid.js"></script>
+    <script>
+        // Background initialization
+        document.addEventListener('DOMContentLoaded', function() {
+            // Initialize main hologram
+            initMainHologram();
+            
+            // Initialize background scene
+            initBackgroundScene();
+            
+            // Initialize SVG background
+            initSVGBackground();
+        });
+
+        function initSVGBackground() {
+            let settings = {
+                amplitudeX: 120,
+                amplitudeY: 30,
+                lines: 30,
+                hueStartColor: 40,
+                saturationStartColor: 35,
+                lightnessStartColor: 75,
+                hueEndColor: 220,
+                saturationEndColor: 25,
+                lightnessEndColor: 10,
+                smoothness: 3.2,
+                offsetX: 14,
+                fill: true
+            };
+
+            let svg = document.getElementById('svg');
+            let winW = window.innerWidth;
+            let winH = window.innerHeight;
+            let Colors = [];
+            let Paths = [];
+            let overflow, startColor, endColor;
+
+            class Path {
+                constructor (y, fill, offsetX) {
+                    this.rootY = y;
+                    this.fill = fill;
+                    this.offsetX = offsetX;
+                };
+                
+                createRoot() {
+                    this.root = [];
+                    let offsetX = this.offsetX;
+                    let x = -overflow + offsetX;
+                    let y = 0;
+                    let rootY = this.rootY;
+                    let upSideDown = 0;
+
+                    this.root.push({ x: x, y: rootY});
+
+                    while (x < winW) {
+                        upSideDown = !upSideDown;
+                        let value = (upSideDown == 0) ? 1 : -1;
+
+                        x += settings.amplitudeX;
+                        y = settings.amplitudeY * value + rootY;
+
+                        this.root.push({ x: x, y: y}); 
+                    };
+
+                    this.root.push({ x: winW + overflow, y: rootY});
+                };
+
+                createPath(){
+                    const root = this.root;
+                    const fill = this.fill;
+                    const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+                    path.setAttribute('fill', fill);
+                    path.setAttribute('stroke', fill);
+                    svg.appendChild(path);
+
+                    let d = `M -${overflow} ${winH + overflow}`;
+                    d += ` L ${root[0].x} ${root[0].y}`;
+
+                    for (let i = 1; i < this.root.length - 1; i++) {
+                        let prevPoint = root[i - 1];
+                        let actualPoint = root[i];
+                        let diffX = (actualPoint.x - prevPoint.x) / settings.smoothness;
+                        let x1 = prevPoint.x + diffX;
+                        let x2 = actualPoint.x - diffX;
+                        let x = actualPoint.x;
+                        let y1 = prevPoint.y;
+                        let y2 = actualPoint.y;
+                        let y = actualPoint.y;
+                        
+                        d += ` C ${x1} ${y1}, ${x2} ${y2}, ${x} ${y}`;
+                    }
+
+                    const reverseRoot = root.reverse();
+                    d += ` L ${reverseRoot[0].x} ${reverseRoot[0].y}`;
+                    root.reverse();
+
+                    d += ` L ${winW + overflow} ${winH + overflow}`;
+                    d += ` Z`;
+
+                    path.setAttribute('d', d);
+                };
+            };
+
+            function init(){
+                overflow = Math.abs(settings.lines * settings.offsetX);
+                startColor = `hsl(${settings.hueStartColor}, ${settings.saturationStartColor}%, ${settings.lightnessStartColor}%)`;
+                endColor = `hsl(${settings.hueEndColor}, ${settings.saturationEndColor}%, ${settings.lightnessEndColor}%)`;
+                Colors = chroma.scale([startColor, endColor]).mode('lch').colors(settings.lines + 2);
+
+                Paths = [];
+                if (document.body.contains(svg)) {
+                    document.body.removeChild(svg);
+                }
+                svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+                svg.setAttribute('id', 'svg');
+                document.body.appendChild(svg);
+
+                if (settings.fill) {
+                    svg.style.backgroundColor = Colors[0];
+                }
+
+                for (let i = 0; i < settings.lines + 1; i++) {
+                    let rootY = parseInt(winH / settings.lines * i);
+                    const path = new Path(rootY, Colors[i + 1], settings.offsetX * i);
+                    Paths.push(path);
+                    path.createRoot();
+                }
+                Paths.forEach(function(path) {
+                    path.createPath();
+                });
+            }
+            init();
+
+            window.addEventListener('resize', function() {
+                winW = window.innerWidth;
+                winH = window.innerHeight;
+                init();
+            });
+        }
+
+        function initBackgroundScene() {
+            try {
+                const scene = new THREE.Scene();
+                const camera = new THREE.PerspectiveCamera(75, window.innerWidth / window.innerHeight, 0.1, 1000);
+                const renderer = new THREE.WebGLRenderer({ 
+                    alpha: true, 
+                    antialias: true,
+                    powerPreference: "high-performance"
+                });
+                
+                renderer.setSize(window.innerWidth, window.innerHeight);
+                renderer.setClearColor(0x000000, 0);
+                renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+                
+                renderer.domElement.style.position = 'fixed';
+                renderer.domElement.style.top = '0';
+                renderer.domElement.style.left = '0';
+                renderer.domElement.style.zIndex = '-2';
+                renderer.domElement.style.pointerEvents = 'none';
+                
+                document.body.appendChild(renderer.domElement);
+                
+                const geometry = new THREE.IcosahedronGeometry(2, 1);
+                const material = new THREE.MeshBasicMaterial({ 
+                    color: 0xd9b08c,
+                    wireframe: true,
+                    transparent: true,
+                    opacity: 0.6
+                });
+                
+                const mesh = new THREE.Mesh(geometry, material);
+                scene.add(mesh);
+                
+                camera.position.z = 5;
+                
+                const ambientLight = new THREE.AmbientLight(0x404040, 0.5);
+                scene.add(ambientLight);
+                
+                const directionalLight = new THREE.DirectionalLight(0xffcb9a, 0.8);
+                directionalLight.position.set(1, 1, 1);
+                scene.add(directionalLight);
+                
+                function animate() {
+                    requestAnimationFrame(animate);
+                    
+                    mesh.rotation.x += 0.005;
+                    mesh.rotation.y += 0.008;
+                    
+                    renderer.render(scene, camera);
+                }
+                
+                animate();
+                
+                window.addEventListener('resize', function() {
+                    camera.aspect = window.innerWidth / window.innerHeight;
+                    camera.updateProjectionMatrix();
+                    renderer.setSize(window.innerWidth, window.innerHeight);
+                });
+                
+            } catch (error) {
+                console.error('Error initializing background Three.js scene:', error);
+            }
+        }
+
+        function initMainHologram() {
+            try {
+                const container = document.getElementById('hologram-container');
+                if (!container) {
+                    console.warn('Hologram container not found');
+                    return;
+                }
+                
+                container.innerHTML = '';
+                
+                const scene = new THREE.Scene();
+                const camera = new THREE.PerspectiveCamera(75, 1, 0.1, 1000);
+                camera.position.z = 4;
+                
+                const renderer = new THREE.WebGLRenderer({ 
+                    alpha: true,
+                    antialias: true,
+                    powerPreference: "high-performance"
+                });
+                renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+                renderer.setSize(300, 300);
+                renderer.setClearColor(0x000000, 0);
+                
+                renderer.domElement.style.opacity = '0.7';
+                renderer.domElement.style.visibility = 'visible';
+                renderer.domElement.style.display = 'block';
+                
+                container.appendChild(renderer.domElement);
+                
+                const geometry = new THREE.IcosahedronGeometry(1.2, 2);
+                
+                const material = new THREE.MeshBasicMaterial({ 
+                    color: 0xffcb9a,
+                    transparent: true,
+                    opacity: 0.9,
+                    wireframe: true,
+                    wireframeLinewidth: 2
+                });
+                
+                const mainMesh = new THREE.Mesh(geometry, material);
+                scene.add(mainMesh);
+                
+                const ambientLight = new THREE.AmbientLight(0x404040, 0.8);
+                scene.add(ambientLight);
+                
+                const directionalLight = new THREE.DirectionalLight(0xd9b08c, 1.2);
+                directionalLight.position.set(5, 5, 5);
+                scene.add(directionalLight);
+                
+                function animate() {
+                    requestAnimationFrame(animate);
+                    
+                    mainMesh.rotation.x += 0.01;
+                    mainMesh.rotation.y += 0.015;
+                    
+                    renderer.render(scene, camera);
+                }
+                
+                animate();
+                
+            } catch (error) {
+                console.error('Error initializing main hologram:', error);
+            }
+        }
+
+        // Project Capsules Interaction
+        document.addEventListener('DOMContentLoaded', function() {
+            const projectCapsules = document.querySelectorAll('.project-capsule');
+            
+            projectCapsules.forEach(capsule => {
+                const header = capsule.querySelector('.capsule-header');
+                
+                header.addEventListener('click', function() {
+                    projectCapsules.forEach(otherCapsule => {
+                        if (otherCapsule !== capsule && otherCapsule.classList.contains('expanded')) {
+                            otherCapsule.classList.remove('expanded');
+                        }
+                    });
+                    
+                    capsule.classList.toggle('expanded');
+                    
+                    if (capsule.classList.contains('expanded')) {
+                        setTimeout(() => {
+                            capsule.scrollIntoView({ 
+                                behavior: 'smooth', 
+                                block: 'nearest' 
+                            });
+                        }, 100);
+                    }
+                });
+            });
+
+            // Work capsules interaction
+            const workCapsules = document.querySelectorAll('.work-capsule');
+            workCapsules.forEach(capsule => {
+                capsule.addEventListener('click', function(e) {
+                    if (window.innerWidth <= 768) {
+                        e.preventDefault();
+                        const inner = this.querySelector('.capsule-inner');
+                        const isFlipped = inner.style.transform === 'rotateY(180deg)';
+                        inner.style.transform = isFlipped ? 'rotateY(0deg)' : 'rotateY(180deg)';
+                    }
+                });
+                
+                capsule.addEventListener('mouseenter', function() {
+                    if (window.innerWidth > 768) {
+                        const inner = this.querySelector('.capsule-inner');
+                        inner.style.transform = 'rotateY(180deg)';
+                    }
+                });
+                
+                capsule.addEventListener('mouseleave', function() {
+                    if (window.innerWidth > 768) {
+                        const inner = this.querySelector('.capsule-inner');
+                        inner.style.transform = 'rotateY(0deg)';
+                    }
+                });
+            });
+
+            // Scroll animations
+            const scrollElements = document.querySelectorAll('.scroll-element');
+            const elementInView = (el, dividend = 1) => {
+                const elementTop = el.getBoundingClientRect().top;
+                return (elementTop <= (window.innerHeight || document.documentElement.clientHeight) / dividend);
+            };
+
+            const displayScrollElement = (element) => {
+                element.classList.add('visible');
+            };
+
+            const handleScrollAnimation = () => {
+                scrollElements.forEach((el) => {
+                    if (elementInView(el, 1.2)) {
+                        displayScrollElement(el);
+                    }
+                });
+            };
+
+            window.addEventListener('scroll', () => {
+                handleScrollAnimation();
+            });
+
+            // Initial check
+            handleScrollAnimation();
+        });
+
+        // Capsule expansion functionality
+        document.querySelectorAll('.capsule-item-1').forEach(capsule => {
+            capsule.addEventListener('click', function() {
+                this.classList.toggle('expanded-1');
+            });
+        });
+
+        // Scroll animation functionality
+        const observerOptions1 = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer1 = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible-1');
+                }
+            });
+        }, observerOptions1);
+
+        document.querySelectorAll('.scroll-element-1').forEach(element => {
+            observer1.observe(element);
+        });
+
+        // Service bubble hover effects
+        document.querySelectorAll('.service-bubble-1').forEach(bubble => {
+            bubble.addEventListener('mouseenter', function() {
+                this.style.zIndex = '100';
+            });
+            
+            bubble.addEventListener('mouseleave', function() {
+                this.style.zIndex = '';
+            });
+        });
+    </script>
+</body>
+</html>
